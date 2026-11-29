@@ -551,3 +551,17 @@ body::before {
 /* Сторінка короткого фотокейсу: фото — першими */
 .p-short-gallery { padding-top: clamp(8px, 2vw, 16px); }
 .short-grid .card { margin-top: 0 !important; }
+
+/* Типографічна обкладинка — поки в проєкту немає фото */
+.ph--type {
+  flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 10px;
+  padding: clamp(20px, 3vw, 36px);
+  background: radial-gradient(120% 90% at 85% 10%, rgba(240, 122, 87, .35), transparent 60%), var(--accent);
+  color: #fff;
+}
+.ph__big { font-family: var(--serif); font-weight: 500; line-height: .85; letter-spacing: -.02em; font-size: clamp(72px, 9vw, 150px); }
+.ph__cap { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; opacity: .9; max-width: 28ch; }
+.ph--type::after {
+  content: ""; position: absolute; right: clamp(20px, 3vw, 36px); top: clamp(20px, 3vw, 36px);
+  width: 56px; height: 56px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .5);
+}
