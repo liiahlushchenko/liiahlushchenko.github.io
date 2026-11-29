@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ======= НАЗВА ТА ОПИС САЙТУ (для Google і для прев'ю посилань) ======= -->
+  <title>Лія Глущенко — Event & Project Manager</title>
+  <meta name="description" content="Лія Глущенко — Event & Project Manager з понад 8 роками досвіду: фестивалі та масштабні події, освітні програми й корпоративне навчання, грантові проєкти, внутрішні комунікації.">
+
+  <!-- Прев'ю, коли посилання надсилають у LinkedIn, Telegram, Viber тощо.
+       ПІСЛЯ ПУБЛІКАЦІЇ замініть https://liiahlushchenko.github.io/ на вашу справжню адресу (у 2 місцях нижче). -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Лія Глущенко — Event & Project Manager">
+  <meta property="og:description" content="Фестивалі, освітні програми, грантові проєкти та внутрішні комунікації. 8+ років досвіду.">
+  <meta property="og:url" content="https://liiahlushchenko.github.io/">
+  <meta property="og:image" content="https://liiahlushchenko.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F4EFE7">
+  <link rel="preload" href="fonts/cormorant-garamond-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  { "@context": "https://schema.org", "@type": "Person", "name": "Лія Глущенко", "jobTitle": "Event & Project Manager" }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="На головну">Лія<i>.</i>Г</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="label">Меню</span><span class="bars" aria-hidden="true"></span></button>
+      <nav class="nav" id="nav" aria-label="Головне меню">
+        <a href="#projects">Проєкти</a>
+        <a href="#about">Про мене</a>
+        <a href="#services">Напрями</a>
+        <a href="#contact">Контакти</a>
+        <a class="btn btn--small" data-action="email">Написати <span class="arr">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Перший екран -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="hero-status eyebrow" id="hero-status"><span class="dot" aria-hidden="true"></span><span id="hero-status-text"></span></p>
+          <h1 class="hero-name" id="hero-name">Лія Глущенко</h1>
+          <p class="hero-role" id="hero-role">Event &amp; Project Manager</p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a class="btn btn--accent" href="#projects">Переглянути проєкти <span class="arr">→</span></a>
+            <a class="btn" data-action="cv">Завантажити CV <span class="arr">↓</span></a>
+            <a class="btn" href="#contact">Зв'язатися зі мною</a>
+          </div>
+        </div>
+        <div class="collage" id="collage"></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+
+    <!-- Цифри -->
+    <section class="stats" aria-label="Ключові результати">
+      <div class="wrap"><div class="stats-grid" id="stats"></div></div>
+    </section>
+
+    <!-- Проєкти -->
+    <section class="section" id="projects" aria-labelledby="projects-title" style="padding-top:clamp(40px,6vw,80px)">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">(01) — Портфоліо</span>
+          <h2 class="section-title" id="projects-title">Вибрані <em>проєкти</em></h2>
+          <span class="eyebrow" id="projects-count"></span>
+        </div>
+        <div class="projects-toolbar">
+          <div class="filters" id="filters" role="group" aria-label="Фільтр за категоріями"></div>
+        </div>
+        <div class="projects-list" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Про мене -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">(02) — Про мене</span>
+          <h2 class="section-title" id="about-title">Як я <em>працюю</em></h2>
+          <span></span>
+        </div>
+        <div class="about-grid">
+          <div class="about-portrait reveal" id="about-portrait"></div>
+          <div>
+            <p class="about-lead reveal" id="about-lead"></p>
+            <div class="about-text reveal" id="about-text"></div>
+            <p class="eyebrow" style="margin-top:56px">Досвід</p>
+            <ul class="exp" id="exp"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Напрями -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-num">(03) — Напрями</span>
+          <h2 class="section-title" id="services-title">З чим можу <em>допомогти</em></h2>
+          <span></span>
+        </div>
+        <div class="services-grid" id="services-list"></div>
+      </div>
+    </section>
+
+    <!-- Контакти -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <span class="section-num">(04) — Контакти</span>
+        <h2 class="contact-title reveal" id="contact-title">Напишіть <em>мені</em></h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-actions">
+              <a class="btn btn--accent" data-action="email">Написати на email <span class="arr">→</span></a>
+              <a class="btn" data-action="linkedin">LinkedIn <span class="arr">↗</span></a>
+              <a class="btn" data-action="cv">Завантажити CV <span class="arr">↓</span></a>
+            </div>
+            <div class="contact-lines" id="contact-lines"></div>
+          </div>
+          <div class="reveal reveal-d1">
+            <p class="eyebrow">Відкрита до ролей</p>
+            <ul class="open-to" id="open-to"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year></span> <span data-site-name></span></span>
+      <a href="#main">Нагору ↑</a>
+    </div>
+  </footer>
+
+  <!-- Дані сайту (редагуються тут) -->
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <!-- Скрипти (редагувати не потрібно) -->
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

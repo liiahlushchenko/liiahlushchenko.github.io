@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проєкт — Лія Глущенко</title>
+  <meta name="description" content="Проєкт із портфоліо Лії Глущенко, Event & Project Manager.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Проєкт — Лія Глущенко, Event & Project Manager">
+  <meta property="og:image" content="https://liiahlushchenko.github.io/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F4EFE7">
+  <link rel="preload" href="fonts/cormorant-garamond-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="На головну">Лія<i>.</i>Г</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="label">Меню</span><span class="bars" aria-hidden="true"></span></button>
+      <nav class="nav" id="nav" aria-label="Головне меню">
+        <a href="index.html#projects">Проєкти</a>
+        <a href="index.html#about">Про мене</a>
+        <a href="index.html#services">Напрями</a>
+        <a href="index.html#contact">Контакти</a>
+        <a class="btn btn--small" data-action="email">Написати <span class="arr">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main"><div id="project"></div></main>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="section-num">Контакти</span>
+      <h2 class="contact-title" id="contact-title" style="font-size:clamp(48px,7vw,104px)">Обговоримо <em>ваш проєкт?</em></h2>
+      <div class="contact-actions">
+        <a class="btn btn--accent" data-action="email">Написати на email <span class="arr">→</span></a>
+        <a class="btn" data-action="linkedin">LinkedIn <span class="arr">↗</span></a>
+        <a class="btn" data-action="cv">Завантажити CV <span class="arr">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year></span> <span data-site-name></span></span>
+      <a href="index.html">На головну</a>
+    </div>
+  </footer>
+
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
