@@ -94,7 +94,7 @@
       (U.show(p.short) ? '<p class="p-short">' + U.text(p.short) + "</p>" : "") +
       '<dl class="p-meta">' + meta + "</dl>" +
       // у короткому фотокейсі велике фото не дублюємо — одразу галерея
-      (isShort ? "" : '<div class="media p-cover">' + U.media(p.cover, { alt: U.plain(p.title), eager: true, label: "Головне фото проєкту" }) + "</div>") +
+      (isShort ? "" : '<div class="media p-cover">' + U.cover(p, { alt: U.plain(p.title), eager: true }) + "</div>") +
     "</section>";
 
   var bodyHTML =

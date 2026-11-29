@@ -81,7 +81,7 @@
       ? '<div class="card__hl"><strong>' + U.esc(p.highlight.value) + "</strong><span>" + U.text(p.highlight.label) + "</span></div>" : "";
     return '<article class="card' + (wide ? " card--wide" : "") + '" style="animation-delay:' + (idx * 70) + 'ms">' +
       '<a class="card__link" href="project.html?id=' + encodeURIComponent(p.id) + '">' +
-        '<div class="media card__media">' + U.media(p.cover, { alt: U.plain(p.title), label: "Обкладинка проєкту" }) + "</div>" +
+        '<div class="media card__media">' + U.cover(p, { alt: U.plain(p.title) }) + "</div>" +
         '<div class="card__body">' +
           '<div class="card__meta"><span class="eyebrow">' + U.esc(cats[0] || "") + "</span>" +
             (U.show(p.year) ? '<span class="eyebrow">' + U.text(p.year) + "</span>" : "") + "</div>" +
@@ -97,7 +97,7 @@
     var n = (p.photos || []).filter(function (x) { return x && !U.isEmpty(x.src); }).length;
     return '<article class="card card--short" style="animation-delay:' + (idx * 70) + 'ms">' +
       '<a class="card__link" href="project.html?id=' + encodeURIComponent(p.id) + '">' +
-        '<div class="media card__media">' + U.media(p.cover, { alt: U.plain(p.title), label: "Обкладинка" }) + "</div>" +
+        '<div class="media card__media">' + U.cover(p, { alt: U.plain(p.title) }) + "</div>" +
         '<div class="card__body">' +
           '<div class="card__meta"><span class="eyebrow">Фотокейс' + (n ? " · " + n + " фото" : "") + "</span>" +
             (U.show(p.year) ? '<span class="eyebrow">' + U.text(p.year) + "</span>" : "") + "</div>" +

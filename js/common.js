@@ -46,6 +46,15 @@
       (opts.eager ? ' fetchpriority="high"' : ' loading="lazy"') +
       ' decoding="async" style="object-position:' + U.esc(pos) + '" onerror="SiteUtil.imgError(this)">';
   };
+  /* Обкладинка проєкту: фото, а якщо фото ще немає — типографічна обкладинка */
+  U.cover = function (p, opts) {
+    if (p.cover && !U.isEmpty(p.cover.src)) return U.media(p.cover, opts);
+    var big = p.highlight && U.show(p.highlight.value) ? p.highlight.value : "";
+    var cap = p.highlight && U.show(p.highlight.label) ? U.plain(p.highlight.label) : U.plain(p.organization);
+    return '<div class="ph ph--type" role="img" aria-label="' + U.esc(U.plain(p.title)) + '">' +
+      (big ? '<span class="ph__big">' + U.esc(big) + "</span>" : "") +
+      '<span class="ph__cap">' + U.esc(cap) + "</span></div>";
+  };
   U.imgError = function (img) {
     var path = img.getAttribute("src");
     var box = document.createElement("div");
