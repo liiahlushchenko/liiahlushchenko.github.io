@@ -54,6 +54,41 @@ window.PROJECTS = [
 
   /* ---------------------------------------------------------------- */
   {
+    id: "knyzhkova-krayina",
+    title: "«Книжкова країна»",
+    categories: ["festivals"],
+    year: "2025 — дотепер",
+    organization: "Фестиваль «Книжкова країна», ВДНГ",
+    short: "Повна координація двох книжкових фестивалів: понад 250 подій у першому й понад 450 — у другому.",
+    highlight: { value: "700+", label: "подій у двох фестивалях" },
+    description: [
+      "Книжковий фестиваль на ВДНГ у Києві, який відбувається двічі на рік — у квітні та вересні. Я відповідаю за координацію подій фестивалю з березня 2025 року."
+    ],
+    role: "Координаторка подій фестивалю",
+    tasks: [
+      "Повна координація подій двох фестивалів",
+      "Розробка та супровід програми заходів",
+      "Організація та контроль роботи волонтерів, формування команд",
+      "Логістика та тайм-менеджмент подій",
+      "Комунікація з учасниками, видавцями та волонтерами"
+    ],
+    results: [
+      "Понад 250 подій у програмі першого фестивалю",
+      "Понад 450 подій у програмі другого фестивалю"
+    ],
+    partners: [],
+    cover: { src: "images/projects/knyzhkova-krayina/01.jpg", position: "center" },
+    photos: [
+      { src: "images/projects/knyzhkova-krayina/01.jpg", caption: "" },
+      { src: "images/projects/knyzhkova-krayina/02.jpg", caption: "" },
+      { src: "images/projects/knyzhkova-krayina/03.jpg", caption: "" },
+      { src: "images/projects/knyzhkova-krayina/04.jpg", caption: "" }
+    ],
+    links: []
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
     id: "vidnaideni",
     group: "shotam",
     title: "Фестиваль «Віднайдені»",
@@ -253,41 +288,6 @@ window.PROJECTS = [
       { title: "Про ідею рейву на shotam.info", url: "https://shotam.info/vytantsiuvaty-te-shcho-nakypilo-shotam-orhanizovuie-terapevtychnyy-reyv/" },
       { title: "Відео з події (YouTube)", url: "https://www.youtube.com/shorts/7e5ywWHquNY" }
     ]
-  },
-
-  /* ---------------------------------------------------------------- */
-  {
-    id: "knyzhkova-krayina",
-    title: "«Книжкова країна»",
-    categories: ["festivals"],
-    year: "2025 — дотепер",
-    organization: "Фестиваль «Книжкова країна», ВДНГ",
-    short: "Повна координація двох книжкових фестивалів: понад 250 подій у першому й понад 450 — у другому.",
-    highlight: { value: "700+", label: "подій у двох фестивалях" },
-    description: [
-      "Книжковий фестиваль на ВДНГ у Києві, який відбувається двічі на рік — у квітні та вересні. Я відповідаю за координацію подій фестивалю з березня 2025 року."
-    ],
-    role: "Координаторка подій фестивалю",
-    tasks: [
-      "Повна координація подій двох фестивалів",
-      "Розробка та супровід програми заходів",
-      "Організація та контроль роботи волонтерів, формування команд",
-      "Логістика та тайм-менеджмент подій",
-      "Комунікація з учасниками, видавцями та волонтерами"
-    ],
-    results: [
-      "Понад 250 подій у програмі першого фестивалю",
-      "Понад 450 подій у програмі другого фестивалю"
-    ],
-    partners: [],
-    cover: { src: "images/projects/knyzhkova-krayina/01.jpg", position: "center" },
-    photos: [
-      { src: "images/projects/knyzhkova-krayina/01.jpg", caption: "" },
-      { src: "images/projects/knyzhkova-krayina/02.jpg", caption: "" },
-      { src: "images/projects/knyzhkova-krayina/03.jpg", caption: "" },
-      { src: "images/projects/knyzhkova-krayina/04.jpg", caption: "" }
-    ],
-    links: []
   },
 
   /* ---------------------------------------------------------------- */
