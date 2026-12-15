@@ -29,7 +29,7 @@ window.SITE = {
        cv:       "cv/Liia-Hlushchenko-CV.pdf",   ← файл треба покласти в папку cv
   */
   email: "liya.lutsk@gmail.com",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/liiahlushchenko/",
   cv: "",
 
   // Додатково (необовʼязково): Telegram або телефон. Порожнє — не показується.
@@ -52,7 +52,7 @@ window.SITE = {
   */
   heroPhotos: [
     { src: "images/projects/vidnaideni/02.jpg", caption: "Фестиваль «Віднайдені»", position: "55% center" },
-    { src: "images/projects/knyzhkova-krayina/01.jpg", caption: "«Книжкова країна»", position: "center" },
+    { src: "images/projects/knyzhkova-krayina/05.jpg", caption: "«Книжкова країна»", position: "center" },
     { src: "images/projects/np-business-school/05.jpg", caption: "Школа бізнесу Нової пошти", position: "center 30%" }
   ],
 
