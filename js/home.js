@@ -166,6 +166,21 @@
       '<span class="yrs">' + (U.show(x.years) ? U.text(x.years) : "") + "</span></li>";
   }).join("");
 
+  /* ---------- Донори ---------- */
+  var D = (S.donors || []).filter(function (d) { return d && U.show(d.name); });
+  if (!D.length) { var ds = $("donors"); if (ds) ds.remove(); }
+  else {
+    $("donors-intro").innerHTML = (U.show(S.donorsIntro) ? U.text(S.donorsIntro) : "") +
+      (U.show(S.donorsLink) ? ' <a class="link-arrow" href="' + U.esc(S.donorsLink) + '">Про грантові проєкти →</a>' : "");
+    $("donors-list").innerHTML = D.map(function (d, i) {
+      var mark = U.show(d.logo)
+        ? '<img class="donor__logo" src="' + U.esc(d.logo) + '" alt="' + U.esc(d.name) + '" loading="lazy">'
+        : '<span class="donor__name">' + U.esc(d.name) + "</span>";
+      return '<li class="donor reveal reveal-d' + (i % 3) + '">' + mark +
+        (U.show(d.note) ? '<span class="donor__note">' + U.esc(d.note) + "</span>" : "") + "</li>";
+    }).join("");
+  }
+
   /* ---------- Напрями ---------- */
   $("services-list").innerHTML = (S.services || []).map(function (s, i) {
     return '<div class="service reveal reveal-d' + (i % 3) + '"><span class="service__num">' + String(i + 1).padStart(2, "0") + "</span>" +
