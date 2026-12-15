@@ -578,3 +578,7 @@ body::before {
 .donor:hover .donor__logo { filter: none; opacity: 1; }
 .donor__note { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 @media (max-width: 560px) { .donor { min-height: 0; padding: 20px 18px; } }
+
+/* 4 фотокейси: 2×2 на планшеті, 4 в ряд на великому екрані */
+@media (min-width: 980px) { .short-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1200px) { .short-grid:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); } }
