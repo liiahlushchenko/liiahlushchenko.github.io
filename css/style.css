@@ -559,7 +559,7 @@ body::before {
   background: radial-gradient(120% 90% at 85% 10%, rgba(240, 122, 87, .35), transparent 60%), var(--accent);
   color: #fff;
 }
-.ph__big { font-family: var(--serif); font-weight: 500; line-height: .85; letter-spacing: -.02em; font-size: clamp(72px, 9vw, 150px); }
+.ph__big { font-family: var(--serif); font-weight: 500; line-height: 1; padding-bottom: .08em; letter-spacing: -.02em; font-size: clamp(72px, 9vw, 150px); }
 .ph__cap { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; opacity: .9; max-width: 28ch; }
 .ph--type::after {
   content: ""; position: absolute; right: clamp(20px, 3vw, 36px); top: clamp(20px, 3vw, 36px);
